@@ -4,7 +4,7 @@ Two AI agents share one knowledge base. The researcher searches the web on a top
 
 Research tab: the researcher stores facts with their sources.
 
-![Research tab: stored facts with source links](docs/research.png)
+![Research tab: stored facts with source links](docs/Research.png)
 
 Ask tab: the answerer replies from the stored facts.
 
